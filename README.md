@@ -12,7 +12,7 @@
 
 ### 👋 Hello, I'm Dennys
 
-I'm a **Full Stack Developer based in Arequipa, Peru**, with a technical degree in **Software Design and Development from TECSUP**.
+I'm a **Full Stack Developer based in Arequipa, Peru**, who completed the **Software Design and Development** technical program at **TECSUP** (degree in process).
 
 I enjoy turning complex problems into clear, practical digital experiences — from responsive web platforms to mobile apps and AI-assisted workflows. I care about useful features, thoughtful interfaces, and maintainable code.
 
@@ -52,12 +52,12 @@ I enjoy turning complex problems into clear, practical digital experiences — f
 ### ⚡ Tools & technologies
 
 <div align="center">
-  <img alt="React, TypeScript, JavaScript, Node.js, Next.js, Tailwind CSS, Python, Flutter, Dart, Firebase, Git and Figma" src="https://skillicons.dev/icons?i=react,ts,js,nodejs,nextjs,tailwind,python,flutter,dart,firebase,git,figma&perline=12&theme=dark" />
+  <img alt="React, TypeScript, JavaScript, Node.js, Tailwind CSS, Python, Flutter, Dart, Firebase, Git and Figma" src="https://skillicons.dev/icons?i=react,ts,js,nodejs,tailwind,python,flutter,dart,firebase,git,figma&perline=11&theme=dark" />
 </div>
 
 <br />
 
-**Frontend:** React · TypeScript · JavaScript · Next.js · Tailwind CSS  
+**Frontend:** React · TypeScript · JavaScript · Tailwind CSS  
 **Backend & cloud:** Node.js · Python · Firebase · Cloudflare  
 **Mobile & workflow:** Flutter · Dart · Git · GitHub · Figma
 
